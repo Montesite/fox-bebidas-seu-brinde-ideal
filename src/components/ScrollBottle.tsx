@@ -15,17 +15,17 @@ const ScrollBottle = () => {
       className="fixed right-6 bottom-6 z-50 block hover:scale-105 transition-transform duration-300"
       aria-label="Entrar em contato pelo WhatsApp"
     >
-      <div className="relative w-20 h-44">
+      <div className="relative w-24 h-36">
         <svg
           viewBox="0 0 50 140"
           className="w-full h-full drop-shadow-lg"
-          style={{ filter: 'drop-shadow(0 0 10px hsl(var(--primary) / 0.3))' }}
+          style={{ filter: 'drop-shadow(0 0 10px rgba(37, 211, 102, 0.3))' }}
         >
           {/* Bottle outline */}
           <defs>
             <linearGradient id="liquidGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stopColor="hsl(var(--primary))" />
-              <stop offset="100%" stopColor="hsl(var(--primary-glow))" />
+              <stop offset="0%" stopColor="#25D366" />
+              <stop offset="100%" stopColor="#128C7E" />
             </linearGradient>
             <linearGradient id="glassGradient" x1="0%" y1="0%" x2="100%" y2="0%">
               <stop offset="0%" stopColor="hsl(var(--foreground) / 0.1)" />
@@ -64,7 +64,7 @@ const ScrollBottle = () => {
                 cy={35 + (100 * (1 - liquidLevel))}
                 rx="12"
                 ry="3"
-                fill="hsl(var(--primary))"
+                fill="#25D366"
                 opacity="0.8"
                 className="transition-all duration-300 ease-out"
               />
@@ -101,9 +101,9 @@ const ScrollBottle = () => {
           {/* Bubbles when liquid is present */}
           {liquidLevel > 0.2 && (
             <g className="animate-pulse">
-              <circle cx="20" cy={110 - (40 * liquidLevel)} r="1.5" fill="hsl(var(--primary-glow) / 0.6)" />
-              <circle cx="28" cy={120 - (50 * liquidLevel)} r="1" fill="hsl(var(--primary-glow) / 0.5)" />
-              <circle cx="24" cy={105 - (30 * liquidLevel)} r="1.2" fill="hsl(var(--primary-glow) / 0.4)" />
+              <circle cx="20" cy={110 - (40 * liquidLevel)} r="1.5" fill="rgba(37, 211, 102, 0.6)" />
+              <circle cx="28" cy={120 - (50 * liquidLevel)} r="1" fill="rgba(37, 211, 102, 0.5)" />
+              <circle cx="24" cy={105 - (30 * liquidLevel)} r="1.2" fill="rgba(37, 211, 102, 0.4)" />
             </g>
           )}
         </svg>
