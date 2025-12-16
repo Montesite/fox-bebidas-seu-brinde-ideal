@@ -5,6 +5,7 @@ import Products from "@/components/Products";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
+import ScrollBottle from "@/components/ScrollBottle";
 
 const Index = () => {
   return (
@@ -18,6 +19,7 @@ const Index = () => {
       </main>
       <Footer />
       <WhatsAppButton />
+      <ScrollBottle />
     </div>
   );
 };
