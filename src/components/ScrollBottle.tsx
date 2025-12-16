@@ -15,7 +15,7 @@ const ScrollBottle = () => {
       className="fixed right-6 bottom-6 z-50 block hover:scale-105 transition-transform duration-300"
       aria-label="Entrar em contato pelo WhatsApp"
     >
-      <div className="relative w-16 h-44">
+      <div className="relative w-20 h-44">
         <svg
           viewBox="0 0 50 140"
           className="w-full h-full drop-shadow-lg"
