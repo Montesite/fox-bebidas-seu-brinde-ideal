@@ -1,4 +1,5 @@
 import { Target, Eye, Heart, Award, Users, TrendingUp } from "lucide-react";
+import aboutImage from "@/assets/about-image.jpg";
 
 const About = () => {
   const values = [
@@ -19,17 +20,32 @@ const About = () => {
           <div className="w-16 sm:w-20 lg:w-24 h-1 bg-gradient-gold mx-auto rounded-full" />
         </div>
 
-        {/* História */}
-        <div className="max-w-4xl mx-auto mb-12 sm:mb-16 lg:mb-20">
-          <div className="bg-card rounded-xl sm:rounded-2xl p-6 sm:p-8 lg:p-12 shadow-card border border-border">
-            <h3 className="font-display text-xl sm:text-2xl font-semibold text-primary mb-4 sm:mb-6">
-              Nossa história
-            </h3>
-            <p className="font-body text-sm sm:text-base lg:text-lg text-foreground/80 leading-relaxed">
-              Surgiu a distribuição Fox com a parceria de grandes empresas do ramo de bebidas. 
-              Hoje estamos nas principais redes de supermercados e atacadistas, consolidando nossa 
-              presença no mercado brasileiro e oferecendo produtos de qualidade para nossos clientes.
-            </p>
+        {/* História com Imagem */}
+        <div className="max-w-5xl mx-auto mb-12 sm:mb-16 lg:mb-20">
+          <div className="bg-card rounded-xl sm:rounded-2xl shadow-card border border-border overflow-hidden">
+            <div className="grid md:grid-cols-2 gap-0">
+              {/* Imagem */}
+              <div className="relative h-48 sm:h-64 md:h-full min-h-[200px]">
+                <img 
+                  src={aboutImage} 
+                  alt="Coleção de vinhos e destilados premium da Fox Bebidas"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-card/20 md:to-transparent" />
+              </div>
+              
+              {/* Conteúdo */}
+              <div className="p-6 sm:p-8 lg:p-10 flex flex-col justify-center">
+                <h3 className="font-display text-xl sm:text-2xl font-semibold text-primary mb-4 sm:mb-6">
+                  Nossa história
+                </h3>
+                <p className="font-body text-sm sm:text-base lg:text-lg text-foreground/80 leading-relaxed">
+                  Surgiu a distribuição Fox com a parceria de grandes empresas do ramo de bebidas. 
+                  Hoje estamos nas principais redes de supermercados e atacadistas, consolidando nossa 
+                  presença no mercado brasileiro e oferecendo produtos de qualidade para nossos clientes.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
 
