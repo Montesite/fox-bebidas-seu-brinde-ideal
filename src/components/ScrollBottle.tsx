@@ -12,10 +12,10 @@ const ScrollBottle = () => {
       href={`https://wa.me/${phoneNumber}?text=${message}`}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed right-6 bottom-6 z-50 block hover:scale-105 transition-transform duration-300"
+      className="fixed right-3 sm:right-6 bottom-3 sm:bottom-6 z-50 block hover:scale-105 transition-transform duration-300"
       aria-label="Entrar em contato pelo WhatsApp"
     >
-      <div className="relative w-28 h-36">
+      <div className="relative w-20 h-28 sm:w-24 sm:h-32 lg:w-28 lg:h-36">
         <svg
           viewBox="0 0 50 140"
           className="w-full h-full drop-shadow-lg"
