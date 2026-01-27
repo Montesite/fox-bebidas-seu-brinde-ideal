@@ -17,6 +17,7 @@ const Header = () => {
     { href: "#inicio", label: "Início" },
     { href: "#sobre", label: "Sobre" },
     { href: "#produtos", label: "Produtos" },
+    { href: "#catalogo", label: "Catálogo" },
     { href: "#contato", label: "Contato" },
   ];
 
