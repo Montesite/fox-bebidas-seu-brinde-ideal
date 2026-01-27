@@ -3,13 +3,13 @@ import { FileText, ExternalLink } from "lucide-react";
 const Catalog = () => {
   const catalogs = [
     {
-      title: "Catálogo de Produtos 1",
-      description: "Confira nossa linha completa de bebidas e destilados",
+      title: "Catálogo de Vinhos",
+      description: "Confira nossa seleção completa de vinhos e espumantes",
       link: "https://drive.google.com/file/d/1RVgr7o1bAi-q9MH5jeQ4jaMGujkDqdNx/view?usp=sharing",
     },
     {
-      title: "Catálogo de Produtos 2",
-      description: "Veja nossa seleção especial de vinhos e espumantes",
+      title: "Catálogo de Destilados",
+      description: "Veja nossa linha premium de destilados e licores",
       link: "https://drive.google.com/file/d/1FdFIy86XYoyR-F65NgCHm2IZ3aYIoufC/view?usp=sharing",
     },
   ];
