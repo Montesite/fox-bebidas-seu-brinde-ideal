@@ -1,0 +1,9 @@
+# Fox Bebidas
+
+> Fox Bebidas - Distribuidora de bebidas alcoólicas, destilados, vinhos, espumantes e cervejas. Parceria com grandes marcas, atendendo supermercados e atacadistas.
+
+- Site: https://foxdistribuicao.com.br/
+
+## Páginas
+
+- [Início](https://foxdistribuicao.com.br/)

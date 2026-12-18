@@ -14,4 +14,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://foxbebidas.com.br/sitemap.xml
+Sitemap: https://foxdistribuicao.com.br/sitemap.xml
